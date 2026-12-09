@@ -49,6 +49,10 @@ Hooks.once("init", () => {
   registerFonts();
 });
 
+Hooks.once("setup", () => {
+  game.settings.settings.get("core.tokenAutoRotate").default = false;
+});
+
 /* -------------------------------------------------- */
 
 /**
